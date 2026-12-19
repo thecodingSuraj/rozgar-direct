@@ -1,0 +1,13 @@
+[ {
+  "userId" : "d2eb8265-97a0-4e83-93bb-306289b6f659",
+  "message" : "New application received: Driver Required",
+  "read" : false,
+  "id" : "4c37e030-297d-4622-a98c-1f87e628f770",
+  "createdAt" : "2026-11-19T16:07:45.997612600Z"
+}, {
+  "userId" : "52152345-96e2-48a5-9966-a08cf260b354",
+  "message" : "New work offer from Suraj Singh",
+  "read" : false,
+  "id" : "2e2fcb1e-e5a7-4547-8854-a504722d3f47",
+  "createdAt" : "2026-11-20T05:34:51.737171200Z"
+} ]

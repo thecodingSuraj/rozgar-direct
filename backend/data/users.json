@@ -1,0 +1,49 @@
+[ {
+  "name" : "Test User",
+  "email" : "testuser987654@gmail.com",
+  "mobile" : "9999999999",
+  "password" : "$2a$10$Et.xOq3q9vJrtu9CpUm/aenDcCzXUf8P0DyFdDCM6T9JUJKpB7k6m",
+  "role" : "WORKER",
+  "id" : "d0a21159-7a9c-4086-bc3d-66c4ad95920d",
+  "createdAt" : "2026-11-19T15:38:26.070578300Z"
+}, {
+  "name" : "Suraj Singh",
+  "email" : "suraj12singh111@gmail.com",
+  "mobile" : "08815580040",
+  "password" : "$2a$10$vUBm8mW1PC2PjLuW5ALwg.i9gE6KRzSBAFV4mFY4DjMBxPoLe21Fq",
+  "role" : "ADMIN",
+  "id" : "130eb1f5-75fc-460a-a3a9-631cbd66d34d",
+  "createdAt" : "2026-11-19T16:01:26.369808600Z"
+}, {
+  "name" : "Manohar",
+  "email" : "manohar@gmail.com",
+  "mobile" : "9965889445",
+  "password" : "$2a$10$cPbqjjuPUqXaSYPQF0eHdec2T6VqzWZNH10eacaGO97yEV/0Vdy9O",
+  "role" : "WORKER",
+  "id" : "52152345-96e2-48a5-9966-a08cf260b354",
+  "createdAt" : "2026-11-19T16:02:29.770996900Z"
+}, {
+  "name" : "Suraj Singh",
+  "email" : "suraj@gmail.com",
+  "mobile" : "08815580040",
+  "password" : "$2a$10$hV0qTHPc.sSzZ73tcLDI.OtkgOD.ksUAS/dzoAlyAcCTA8l5n6R8m",
+  "role" : "EMPLOYER",
+  "id" : "d2eb8265-97a0-4e83-93bb-306289b6f659",
+  "createdAt" : "2026-11-19T16:04:30.439181400Z"
+}, {
+  "name" : "Rupesh Kumawat",
+  "email" : "rupesh@gmail.com",
+  "mobile" : "08815580040",
+  "password" : "$2a$10$DY4aXOfdV6rPUtHhi20EV.NskJ67RiO3THrdRsHq639SQeHp4TRcC",
+  "role" : "EMPLOYER",
+  "id" : "05e31d14-0aaf-4208-bdcf-c9c279f73165",
+  "createdAt" : "2026-11-20T08:27:14.814029Z"
+}, {
+  "name" : "Rohan",
+  "email" : "rohan@gmail.com",
+  "mobile" : "9915580040",
+  "password" : "$2a$10$h0gswk3lK4NYRAFLHlbT5.2k04B9T/wYE0898JHk3zXOgDRlzntZK",
+  "role" : "WORKER",
+  "id" : "1c6fa4ae-704b-44cc-951c-8b10b9c379e2",
+  "createdAt" : "2026-11-20T08:31:53.792190700Z"
+} ]

@@ -1,0 +1,15 @@
+[ {
+  "name" : "Manohar",
+  "mobile" : "9585751546",
+  "location" : "Indore",
+  "category" : "Driver",
+  "skills" : [ "Driver" ],
+  "experienceYears" : 5,
+  "expectedSalary" : 900,
+  "salaryType" : "DAILY",
+  "available" : true,
+  "bio" : "",
+  "userId" : "52152345-96e2-48a5-9966-a08cf260b354",
+  "id" : "8637e053-39da-4cfc-9096-20e91b4fd3f3",
+  "createdAt" : "2026-11-19T16:06:58.912982900Z"
+} ]

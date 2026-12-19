@@ -1,0 +1,12 @@
+[ {
+  "employerId" : "d2eb8265-97a0-4e83-93bb-306289b6f659",
+  "employerName" : "Suraj Singh",
+  "workerId" : "52152345-96e2-48a5-9966-a08cf260b354",
+  "workerName" : "Manohar",
+  "message" : "We would like to offer you work.",
+  "salary" : 900.0,
+  "salaryType" : "DAILY",
+  "status" : "PENDING",
+  "id" : "04016a38-af8c-4ac1-9a45-1bad787a02f3",
+  "createdAt" : "2026-11-20T05:34:51.719147800Z"
+} ]
